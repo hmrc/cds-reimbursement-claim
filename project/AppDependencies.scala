@@ -5,12 +5,12 @@ object AppDependencies {
 
   val playVersion          = "-play-30"
   val bootstrapVersion     = "10.10.0"
-  val hmrcMongoPlayVersion = "2.13.0"
+  val hmrcMongoPlayVersion = "2.15.0"
 
   val compile = Seq(
     "uk.gov.hmrc"       %% s"bootstrap-backend$playVersion"         % bootstrapVersion,
     "uk.gov.hmrc.mongo" %% s"hmrc-mongo-work-item-repo$playVersion" % hmrcMongoPlayVersion,
-    "org.typelevel"     %% "cats-core"                              % "2.15.0"
+    "org.typelevel"     %% "cats-core"                              % "2.13.0"
   )
 
   val test = Seq(
